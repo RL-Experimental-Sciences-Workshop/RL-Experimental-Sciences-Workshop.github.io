@@ -13,10 +13,13 @@ these questions.
 
 There are three ways to contribute:
 
-- **Propose a challenge:** describe an open scientific or methodological problem.
-- **Enrich a challenge:** share relevant literature, datasets, simulators,
+- [**Propose a research challenge**](https://github.com/RL-Experimental-Sciences-Workshop/RL-Experimental-Sciences-Workshop.github.io/issues/new?template=01-propose-challenge.yml):
+  describe an open scientific or methodological problem.
+- [**Enrich an existing challenge**](https://github.com/RL-Experimental-Sciences-Workshop/RL-Experimental-Sciences-Workshop.github.io/issues/new?template=02-enrich-challenge.yml):
+   share relevant literature, datasets, simulators,
   benchmarks, or experimental insights.
-- **Contribute a research response:** share a method, theoretical result,
+- [**Contribute a research response**](https://github.com/RL-Experimental-Sciences-Workshop/RL-Experimental-Sciences-Workshop.github.io/issues/new?template=03-contribute-response.yml):
+   share a method, theoretical result,
   benchmark, or experimental study.
 
 Contributions from both experimental scientists and machine-learning
@@ -24,3 +27,5 @@ researchers are welcome. Preliminary ideas are valuable: the goal is to
 identify important problems, connect relevant communities, and make
 progress together.
 
+Not sure where to start? [Open a new issue](https://github.com/RL-Experimental-Sciences-Workshop/RL-Experimental-Sciences-Workshop.github.io/issues/new/choose)
+and choose the contribution type that best matches your idea.
