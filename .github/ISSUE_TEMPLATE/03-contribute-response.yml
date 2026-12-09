@@ -22,7 +22,7 @@ body:
     attributes:
       label: Related research challenge
       description: "Link to the challenge this contribution addresses, if available."
-      placeholder: "https://github.com/lebrice/Sequoia/issues/..."
+      placeholder: "https://github.com/..."
     validations:
       required: false
 
