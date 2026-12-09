@@ -19,7 +19,7 @@ body:
     attributes:
       label: Related challenge
       description: "Link to the GitHub issue or describe the challenge this contribution relates to."
-      placeholder: "https://github.com/lebrice/Sequoia/issues/..."
+      placeholder: "https://github.com/..."
     validations:
       required: true
 
