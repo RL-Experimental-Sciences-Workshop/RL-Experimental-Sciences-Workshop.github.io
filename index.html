@@ -537,11 +537,19 @@ header h1{font-size:2rem}
 }
 
 	
+
+.community-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
 .community-link {
   display: inline-flex;
   justify-content: center;
-  margin-top: 8px;
-  margin-right: 5px;
+  align-items: center;
   padding: 9px 13px;
   border-radius: 7px;
   background: var(--primary);
@@ -549,6 +557,7 @@ header h1{font-size:2rem}
   text-decoration: none;
   font-size: .88rem;
   font-weight: 600;
+  text-align: center;
   transition: background .2s, transform .2s;
 }
 
@@ -590,6 +599,7 @@ header h1{font-size:2rem}
   font-weight: 700;
   font-size: 1.05rem;
 }
+
 
 </style>
 </head>
@@ -2084,6 +2094,7 @@ The policy transfers to experimental DIII-D shots, where it directly commands th
 
 
 	
+
 <section id="community" style="background: var(--bg1);">
   <div class="containera">
 
@@ -2110,15 +2121,18 @@ The policy transfers to experimental DIII-D shots, where it directly commands th
           We welcome researchers interested in developing rigorous
           methods and theoretical guarantees for sequential learning.
         </p>
-        <a class="community-link"
-           href="https://marlelgroup.github.io/"
-           target="_blank" rel="noopener noreferrer">
-          Discover MARLEL ↗
-        </a>
-        <a class="community-link community-secondary"
-           href="https://github.com/marlelgroup/marlelgroup.github.io/issues/new?template=join.yml">
-          Join the MARLEL community ↗
-        </a>
+        <div class="community-actions">
+          <a class="community-link"
+             href="https://marlelgroup.github.io/"
+             target="_blank" rel="noopener noreferrer">
+            Discover MARLEL ↗
+          </a>
+          <a class="community-link community-secondary"
+             href="https://github.com/marlelgroup/marlelgroup.github.io/issues/new?template=join.yml"
+             target="_blank" rel="noopener noreferrer">
+            Join the MARLEL community ↗
+          </a>
+        </div>
       </div>
 
       <!-- STATRL -->
@@ -2130,16 +2144,18 @@ The policy transfers to experimental DIII-D shots, where it directly commands th
           Contribute algorithms, implementations, benchmarks,
           scientific articles, and experimental comparisons.
         </p>
-        <a class="community-link"
-           href="https://statisticalrl.github.io/"
-           target="_blank" rel="noopener noreferrer">
-          Explore StatRL ↗
-        </a>
-        <a class="community-link community-secondary"
-           href="https://github.com/StatisticalRL/statrl/issues/new?template=scientific_contribution.yml"
-           target="_blank" rel="noopener noreferrer">
-          Contribute an algorithm or article ↗
-        </a>
+        <div class="community-actions">
+          <a class="community-link"
+             href="https://statisticalrl.github.io/"
+             target="_blank" rel="noopener noreferrer">
+            Explore StatRL ↗
+          </a>
+          <a class="community-link community-secondary"
+             href="https://github.com/StatisticalRL/statrl/issues/new?template=scientific_contribution.yml"
+             target="_blank" rel="noopener noreferrer">
+            Contribute an algorithm or article ↗
+          </a>
+        </div>
       </div>
 
       <!-- SEQUOIA -->
@@ -2152,15 +2168,18 @@ The policy transfers to experimental DIII-D shots, where it directly commands th
           ecology, physics, or another experimental science,
           we would love to hear about your work.
         </p>
-        <a class="community-link"
-           href="https://sequoia-experimental-sciences-group.github.io//"
-           target="_blank" rel="noopener noreferrer">
-          Discover SEQUOIA ↗
-        </a>
-        <a class="community-link community-secondary"
-           href="https://github.com/sequoia-experimental-sciences-group/sequoia-experimental-sciences-group.github.io/issues/new?template=join.yml">
-          Join the SEQUOIA community ↗
-        </a>
+        <div class="community-actions">
+          <a class="community-link"
+             href="https://sequoia-experimental-sciences-group.github.io/"
+             target="_blank" rel="noopener noreferrer">
+            Discover SEQUOIA ↗
+          </a>
+          <a class="community-link community-secondary"
+             href="https://github.com/sequoia-experimental-sciences-group/sequoia-experimental-sciences-group.github.io/issues/new?template=join.yml"
+             target="_blank" rel="noopener noreferrer">
+            Join the SEQUOIA community ↗
+          </a>
+        </div>
       </div>
 
     </div>
@@ -2183,6 +2202,7 @@ The policy transfers to experimental DIII-D shots, where it directly commands th
 
   </div>
 </section>
+
 
 
 
